@@ -7,7 +7,7 @@ Schedulable class used to schedule the batch job LogBatchPurger
 
 ### Related
 
-[LogBatchPurger](/log-management/LogBatchPurger.md)
+[LogBatchPurger](/jongpie/NebulaLogger/wiki/log-management/LogBatchPurger.md)
 
 ---
 ### Methods

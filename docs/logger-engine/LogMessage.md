@@ -7,10 +7,10 @@ Provides the ability to generate string messages on demand, using String.format(
 
 ### Related
 
-[Logger](/logger-engine/Logger.md)
+[Logger](/jongpie/NebulaLogger/wiki/logger-engine/Logger.md)
 
 
-[LogEntryEventBuilder](/logger-engine/LogEntryEventBuilder.md)
+[LogEntryEventBuilder](/jongpie/NebulaLogger/wiki/logger-engine/LogEntryEventBuilder.md)
 
 ---
 ### Constructors

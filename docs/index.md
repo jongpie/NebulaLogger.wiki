@@ -5,35 +5,35 @@ layout: default
 # Classes
 ## logger-engine
 
-### [FlowLogEntry](/logger-engine/FlowLogEntry.md)
+### [FlowLogEntry](/jongpie/NebulaLogger/wiki/logger-engine/FlowLogEntry.md)
 
 
 Handles adding new log entryies in Flow
 
 
 
-### [FlowRecordLogEntry](/logger-engine/FlowRecordLogEntry.md)
+### [FlowRecordLogEntry](/jongpie/NebulaLogger/wiki/logger-engine/FlowRecordLogEntry.md)
 
 
 Handles adding new log entryies in Flow for a particular SObject record
 
 
 
-### [LogEntryEventBuilder](/logger-engine/LogEntryEventBuilder.md)
+### [LogEntryEventBuilder](/jongpie/NebulaLogger/wiki/logger-engine/LogEntryEventBuilder.md)
 
 
 Builder class that generates each LogEntryEvent__c record
 
 
 
-### [LogMessage](/logger-engine/LogMessage.md)
+### [LogMessage](/jongpie/NebulaLogger/wiki/logger-engine/LogMessage.md)
 
 
 Provides the ability to generate string messages on demand, using String.format()
 
 
 
-### [Logger](/logger-engine/Logger.md)
+### [Logger](/jongpie/NebulaLogger/wiki/logger-engine/Logger.md)
 
 
 The core class for logging
@@ -41,14 +41,14 @@ The core class for logging
 
 ## log-management
 
-### [LogBatchPurgeScheduler](/log-management/LogBatchPurgeScheduler.md)
+### [LogBatchPurgeScheduler](/jongpie/NebulaLogger/wiki/log-management/LogBatchPurgeScheduler.md)
 
 
 Schedulable class used to schedule the batch job LogBatchPurger
 
 
 
-### [LogBatchPurger](/log-management/LogBatchPurger.md)
+### [LogBatchPurger](/jongpie/NebulaLogger/wiki/log-management/LogBatchPurger.md)
 
 
 Batch class used to delete old logs, based on Log__c.LogRetentionDate__c <= :System.today()
@@ -56,7 +56,7 @@ Batch class used to delete old logs, based on Log__c.LogRetentionDate__c <= :Sys
 
 ## packaging
 
-### [LoggerInstallHandler](/packaging/LoggerInstallHandler.md)
+### [LoggerInstallHandler](/jongpie/NebulaLogger/wiki/packaging/LoggerInstallHandler.md)
 
 
 Automatically enables org default settings when installing the managed package

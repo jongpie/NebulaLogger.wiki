@@ -7,13 +7,13 @@ Handles adding new log entryies in Flow for a particular SObject record
 
 ### Related
 
-[FlowLogEntry](/logger-engine/FlowLogEntry.md)
+[FlowLogEntry](/jongpie/NebulaLogger/wiki/logger-engine/FlowLogEntry.md)
 
 
-[Logger](/logger-engine/Logger.md)
+[Logger](/jongpie/NebulaLogger/wiki/logger-engine/Logger.md)
 
 
-[LogEntryEventBuilder](/logger-engine/LogEntryEventBuilder.md)
+[LogEntryEventBuilder](/jongpie/NebulaLogger/wiki/logger-engine/LogEntryEventBuilder.md)
 
 ---
 ### Properties

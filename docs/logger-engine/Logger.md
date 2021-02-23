@@ -7,10 +7,10 @@ The core class for logging
 
 ### Related
 
-[LogEntryEventBuilder](/logger-engine/LogEntryEventBuilder.md)
+[LogEntryEventBuilder](/jongpie/NebulaLogger/wiki/logger-engine/LogEntryEventBuilder.md)
 
 
-[LogMessage](/logger-engine/LogMessage.md)
+[LogMessage](/jongpie/NebulaLogger/wiki/logger-engine/LogMessage.md)
 
 ---
 ### Enums
