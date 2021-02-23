@@ -4,7 +4,6 @@
   * Configure `LoggerSettings__c`
   * Enable Topics for `Log__c` and `LogEntry__c`
 * Logging
-  * Overview
   * Flow and Process Builder Logging - FlowLogEntry, FlowRecordLogEntry, FlowLogRepo and Logger
   * Apex Logging
     * Advanced Apex Features
