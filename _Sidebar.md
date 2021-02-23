@@ -24,3 +24,4 @@
   * Customizing `Log__c.Status__c` Picklist Values
   * View Related Log Entries using lightning web component
   * Auto-Delete Old Logs
+* [Documentation Home](/docs/index.md)
