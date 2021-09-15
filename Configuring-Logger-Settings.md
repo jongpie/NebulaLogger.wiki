@@ -33,6 +33,18 @@ The hierarchy custom settings object `LoggerSettings__c` is used to control the 
             </td>
         </tr>
         <tr>
+            <td>DefaultSaveMethod__c</td>
+            <td>EVENT_BUS</td>
+            <td>This controls the default save method used by Logger when calling saveLog(). Possible values come from the enum <code>Logger.SaveMethod</code>:
+                <ul>
+                    <li>EVENT_BUS - The default save method, this uses the `EventBus` class to publish `LogEntryEvent__e` records. The default save method can also be controlled declaratively by updating the field `LoggerSettings__c.DefaultSaveMethod__c`</li>
+                    <li>QUEUEABLE - This save method will trigger `Logger` to save any pending records asynchronously using a queueable job. This is useful when you need to defer some CPU usage and other limits consumed by Logger.</li>
+                    <li>REST - This save method will use the current user’s session ID to make a synchronous callout to the org’s REST API. This is useful when you have other callouts being made and you need to avoid mixed DML operations.</li>
+                    <li>SYNCHRONOUS_DML - This save method will skip publishing the `LogEntryEvent__e` platform events, and instead immediately creates `Log__c` and `LogEntry__c` records. This is useful when you are logging from within the context of another platform event and/or you do not anticipate any exceptions to occur in the current transaction. **Note**: when using this save method, any exceptions will prevent your log entries from being saved - Salesforce will rollback any DML statements, including your log entries! Use this save method cautiously.</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
             <td>ApplyDataMaskRules__c</td>
             <td>true</td>
             <td>When enabled, any [configured data mask rules](./Configuring-Data-Mask-Rules) will run for the specified Setup Owner</td>
@@ -46,9 +58,11 @@ The hierarchy custom settings object `LoggerSettings__c` is used to control the 
             <td>AnonymousMode__c</td>
             <td>false</td>
             <td>
-                When enabled, logs for the specified Setup Owner are stored anonymously - data stored in the custom objects Log__c and LogEntry__c will not contain any user-identifying info. The audit fields CreatedById and LastModifiedById will (continue to) be the 'Automated Process' system-user.
-                <br />
-                **Note:**The platform event records in LogEntryEvent__e cannot be made fully anonymous - Salesforce automatically sets the field LogEntryEvent__e.CreatedById to the current user. All other user-related fields on LogEntryEvent__e will be set to null (just like on Log__c and LogEntry__c).
+                When enabled, logs for the specified Setup Owner are stored anonymously - data stored in the custom objects Log__c and LogEntry__c will not contain any user-identifying info. The audit fields CreatedById and LastModifiedById will (continue to) be the 'Automated Process' system-user. Notes:
+                <ul>
+                    <li>Anonymous Mode is intended to work when using the save method EVENT_BUS - for any other save method, the (QUEUEABLE, REST and SYNCHRONOUS_DML), the Log__c and LogEntry__c audit fields (CreaetdById, LastModifiedById, etc.) will show as the current user.</li>
+                    <li>The platform event records in LogEntryEvent__e cannot be made fully anonymous - Salesforce automatically sets the field LogEntryEvent__e.CreatedById to the current user. All other user-related fields on LogEntryEvent__e will be set to null (just like on Log__c and LogEntry__c).</li>
+                </ul>
             </td>
         </tr>
         <tr>

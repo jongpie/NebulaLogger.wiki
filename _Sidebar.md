@@ -15,6 +15,7 @@
 - [Logging in Apex](./Logger-for-Apex)
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
+- [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
 <!-- # LogEntryEvent\_\_e Platform Events
 
