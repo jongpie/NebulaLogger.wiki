@@ -1,26 +1,37 @@
-* Getting Started
-  * Installation
-  * Assign Permission Sets to Users
-  * Configure `LoggerSettings__c`
-  * Enable Topics for `Log__c` and `LogEntry__c`
-* Logging
-  * Flow and Process Builder Logging - FlowLogEntry, FlowRecordLogEntry, FlowLogRepo and Logger
-  * Apex Logging
-    * Advanced Apex Features
-      * Fluent API with `LogEntryBuilder`
-      * Setting `LogEntry__c.StackTrace__c`
-      * SaveMethod
-      * suspendSaving() and resumeSaving(), getBufferSize(), flushBuffer()
-      * getLogEntryEvent() and alwaysSave()
-      * `LogMessage` virtual class
-      * Using `Log__c.ParentLog__c`
-  * Subscribe to `LogEntryEvent__e` Platform Events
-* Reporting & Log Management
-  * Log Management fields
-  * How `LogEntry__c.RecordId__c` (and associated fields) works
-  * View Log JSON
-  * Filter list views based on Topics
-  * Customizing `Log__c.Status__c` Picklist Values
-  * View Related Log Entries using lightning web component
-  * Auto-Delete Old Logs
-* [Documentation Home](/docs/index.md)
+## Getting Started
+
+- [Overview](./Home)
+- [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
+
+## Configuring Logger
+
+- [Assigning Permission Sets to Users](./Assigning-Permission-Sets)
+- [Configuring LoggerSettings\_\_c](./Configuring-Logger-Settings)
+- [Configuring Data Mask Rules](./Configuring-Data-Mask-Rules)
+<!-- - Trigger Handler Settings -->
+
+## Implementing Logger
+
+- [Logging in Apex](./Logger-for-Apex)
+- [Logging in Flow & Process Builder](./Logger-for-Flow)
+- [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
+
+<!-- # LogEntryEvent\_\_e Platform Events
+
+- [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview) -->
+
+## Log Management
+
+- [Logger Console app](./Logger-Console-app)
+- [Assigning & Managing Logs](./Managing-Logs)
+- [Using 'View Related Log Entries' Component on Record Pages](./Related-Log-Entries-Component)
+- [Deleting Old Logs](./Deleting-Old-Logs)
+
+## Plugin Framework
+
+- [Overview](./Plugin-Framework)
+- [Slack Plugin](./Slack-Plugin)
+
+# Apex References
+
+- [Logger Apex Documentation Home](https://jongpie.github.io/NebulaLogger/)
