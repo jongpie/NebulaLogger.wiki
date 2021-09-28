@@ -1,6 +1,7 @@
 ## Getting Started
 
 - [Overview](./Home)
+- [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
 
 ## Configuring Logger
