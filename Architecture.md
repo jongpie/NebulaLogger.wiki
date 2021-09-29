@@ -6,7 +6,13 @@ As shown in the above diagram, all of the metadata is broken down into 4 layers/
 
 ## 1. Logger Engine Layer
 
-The core of Nebula Logger that makes logging work. Currently, logging is supported for Apex, lightning web components & aura components, and Flow (including a generic Flow log entry, a record-specific Flow log entry, and a collection-specific Flow log entry). This layer includes 1 platform event object:
+The core of Nebula Logger that makes logging work. Currently, logging is supported for:
+
+- Apex
+- Lightning web components & aura components
+- Flow, including a generic Flow log entry, a record-specific Flow log entry, and a collection-specific Flow log entry
+
+This layer includes 1 platform event object:
 
 - `LogEntryEvent__e` platform event
 
