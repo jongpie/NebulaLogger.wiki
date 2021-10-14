@@ -17,7 +17,7 @@ Nebula Logger is available as both an unlocked package and a managed package. Th
         <tr>
             <td>Future Releases</td>
             <td>Faster release cycle: new patch versions are released (e.g., <code>v4.4.x</code>) for new enhancements & bugfixes that are merged to the <code>main</code> branch in GitHub</td>
-            <td>Slower release cycle: new minor versions are only released (e.g., <code>v4.x</code>) once new enhancements & bugfixes have been tested and code is stabilized</td>
+            <td>Slower release cycle: the managed package only receives new minor versions (e.g., v4.x). It now follows Salesforce's release cycle - it will have 3 planned releases/year (Spring, Summer, and Winter releases). You can reference <a href="https://github.com/jongpie/NebulaLogger/milestones">the list of milestones</a> to see what's planned for each release.</td>
         </tr>
         <tr>
             <td>Public & Protected Apex Methods</td>
