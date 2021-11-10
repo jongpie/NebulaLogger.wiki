@@ -3,6 +3,7 @@
 - [Overview](./Home)
 - [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
+- [Released Package Versions](./Released-Package-Versions)
 
 ## Configuring Logger
 
@@ -16,6 +17,7 @@
 - [Logging in Apex](./Logger-for-Apex)
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
+- [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
 <!-- # LogEntryEvent\_\_e Platform Events
