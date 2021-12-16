@@ -12,6 +12,20 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.6.14" target="_blank">v4.6.14</a>
+            </td>
+            <td>New Logger Settings Component</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lB0QAI" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lB0QAI" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.6.13" target="_blank">v4.6.13</a>
             </td>
             <td>SaveMethod support in Flow & Lightning Components, RegEx filtering in logEntryEventStream component</td>
