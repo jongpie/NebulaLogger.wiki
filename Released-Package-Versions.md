@@ -14,6 +14,20 @@ All of the released 2GP package versions are listed below, including installatio
             <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.0" target="_blank">v4.7.0</a>
             </td>
+            <td>Plugin Framework Overhaul (v2)</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lgBQAQ" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lgBQAQ" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.0" target="_blank">v4.7.0</a>
+            </td>
             <td>Spring '22 Release</td>
             <td>
                 <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lXSQAY" target="_blank">Sandbox</a>
