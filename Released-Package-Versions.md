@@ -12,6 +12,34 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.1" target="_blank">v4.7.3</a>
+            </td>
+            <td>Added Query Selector Classes, Fixed Some Recurring Bugs</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015liHQAQ" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015liHQAQ" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.1" target="_blank">v4.7.2</a>
+            </td>
+            <td>Parent Log Transaction ID Bugfix</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lhdQAA" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lhdQAA" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.1" target="_blank">v4.7.1</a>
             </td>
             <td>Plugin Framework Overhaul (v2)</td>
@@ -60,7 +88,7 @@ All of the released 2GP package versions are listed below, including installatio
             <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.6.15" target="_blank">v4.6.15</a>
             </td>
-            <td>Small bugfixes and test improvements</td>
+            <td>Small Bugfixes and Test Improvements</td>
             <td>
                 <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lKDQAY" target="_blank">Sandbox</a>
             </td>
