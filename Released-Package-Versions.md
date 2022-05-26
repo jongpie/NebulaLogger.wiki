@@ -12,7 +12,21 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
-                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.1" target="_blank">v4.7.3</a>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.4" target="_blank">v4.7.4</a>
+            </td>
+            <td>New Method Logger.logDatabaseErrors()</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015ligQAA" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015ligQAA" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.3" target="_blank">v4.7.3</a>
             </td>
             <td>Added Query Selector Classes, Fixed Some Recurring Bugs</td>
             <td>
@@ -26,7 +40,7 @@ All of the released 2GP package versions are listed below, including installatio
         </tr>
         <tr>
             <td>
-                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.1" target="_blank">v4.7.2</a>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.2" target="_blank">v4.7.2</a>
             </td>
             <td>Parent Log Transaction ID Bugfix</td>
             <td>
