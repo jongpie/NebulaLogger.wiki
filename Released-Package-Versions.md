@@ -12,6 +12,20 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.5" target="_blank">v4.7.5</a>
+            </td>
+            <td>Configurable Behavior for Method Logger.setScenario()</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lkcQAA" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lkcQAA" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.4" target="_blank">v4.7.4</a>
             </td>
             <td>New Method Logger.logDatabaseErrors()</td>
