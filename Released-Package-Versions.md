@@ -12,6 +12,20 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.8" target="_blank">v4.7.8</a>
+            </td>
+            <td>New "Log Batch Purge" Tab</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lmOQAQ" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lmOQAQ" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.7.7" target="_blank">v4.7.7</a>
             </td>
             <td>Bugfix in Logger.setScenario()</td>
