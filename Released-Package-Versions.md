@@ -12,6 +12,20 @@ All of the released 2GP package versions are listed below, including installatio
     <tbody>
         <tr>
             <td>
+                <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.8.2" target="_blank">v4.8.2</a>
+            </td>
+            <td>More Controls for Scenario-Based Logging</td>
+            <td>
+                <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lvuQAA" target="_blank">Sandbox</a>
+            </td>
+            <td>
+                <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5Y0000015lvuQAA" target="_blank">Production</a>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>
                 <a href="https://github.com/jongpie/NebulaLogger/releases/tag/v4.8.1" target="_blank">v4.8.1</a>
             </td>
             <td>New LoggerScenario__c Custom Object</td>
