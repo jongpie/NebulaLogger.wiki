@@ -14,7 +14,7 @@
 
 ## Implementing Logger
 
-- [Logging in Apex](./Logger-for-Apex)
+- [Apex](./Logger-for-Apex)
 - [Flow & Process Builder](./Logger-for-Flow)
 - [Lightning Web Components & Aura Components](./Logger-for-Components)
 - [OmniStudio](./Nebula-Logger-for-OmniStudio)
