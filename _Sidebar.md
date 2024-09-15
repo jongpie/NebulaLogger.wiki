@@ -1,12 +1,11 @@
 ## Getting Started
 
 - [Overview](./Home)
+- [Core Features](./Core-Features)
 - [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
 <!-- - [Released Package Versions](./Released-Package-Versions) -->
-- [Core Features](./Core-Features)
-
-## Configuring Logger
+nfiguring Logger
 
 - [Assigning Permission Sets to Users](./Assigning-Permission-Sets)
 - [Configuring LoggerSettings\_\_c](./Configuring-Logger-Settings)
