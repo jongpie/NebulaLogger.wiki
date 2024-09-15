@@ -30,12 +30,12 @@ ISVs & Package Dependencies
 Troubleshooting
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
-<!-- # LogEntryEvent\_\_e Platform Events
-
-- [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview) -->
-
 ## Managing Logging Telemetry Data
 
+Pub/Sub with Platform Events
+- [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview) -->
+
+Persisted Data with Custom Objects
 - [Logger Console app](./Logger-Console-app)
 - [Assigning & Managing Logs](./Managing-Logs)
 - [Using 'View Related Log Entries' Component on Record Pages](./Related-Log-Entries-Component)
