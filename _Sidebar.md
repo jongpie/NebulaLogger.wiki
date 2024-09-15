@@ -6,7 +6,7 @@
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
 <!-- - [Released Package Versions](./Released-Package-Versions) -->
 
-#Configuring Nebula Logger
+# Configuring Nebula Logger
 
 - [Assigning Permission Sets to Users](./Assigning-Permission-Sets)
 - [Configuring LoggerSettings\_\_c](./Configuring-Logger-Settings)
