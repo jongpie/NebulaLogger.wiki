@@ -43,7 +43,3 @@ Manage Telemetry Data
 
 - [Overview](./Plugin-Framework)
 - [Slack Plugin](./Slack-Plugin)
-
-# Apex References
-
-- [Logger Apex Documentation Home](https://jongpie.github.io/NebulaLogger/)
