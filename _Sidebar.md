@@ -21,7 +21,7 @@ Manual Instrumentation
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
 - [Logging in OmniStudio](./Nebula-Logger-for-OmniStudio)
-- [Logging via API with OpenTelemetry](./Logger-Rest-Resource)
+- [Logging via API with OpenTelemetry](./Logger-REST-Resource)
 
 ISVs & Package Developers
 - [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
