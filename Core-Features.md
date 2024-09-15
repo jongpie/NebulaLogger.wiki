@@ -1,6 +1,11 @@
+## Scenario-Based Logging
+
+TODO
+
+## Tagging Log Entries
 Nebula Logger supports dynamically tagging/labeling your `LogEntry__c` records via Apex, Flow, and custom metadata records in `LogEntryTagRule__mdt`. Tags can then be stored using one of the two supported modes (discussed below).
 
-## Adding Tags in Apex
+### Adding Tags in Apex
 
 Apex developers can use 2 new methods in `LogEntryBuilder` to add tags - `LogEntryEventBuilder.addTag(String)` and `LogEntryEventBuilder.addTags(List<String>)`.
 
@@ -13,13 +18,13 @@ List<String> myTags = new List<String>{'some tag', 'another tag'};
 Logger.debug('my log message').addTags(myTags);
 ```
 
-## Adding Tags in Flow
+### Adding Tags in Flow
 
 Flow builders can use the `Tags` property to specify a comma-separated list of tags to apply to the log entry. This feature is available for all 3 Flow classes: `FlowLogEntry`, `FlowRecordLogEntry` and `FlowCollectionLogEntry`.
 
 ![Flow Logging with Tags](./images/flow-builder-log-with-tags.png)
 
-## Adding Tags with Custom Metadata Records
+### Adding Tags with Custom Metadata Records
 
 Admins can configure tagging rules to append additional tags using the custom metadata type `LogEntryTagRule__mdt`.
 
@@ -42,7 +47,7 @@ Below is an example of what a rule looks like once configured. Based on this rul
 
 ![Tag Rule Example](./images/tag-rule-example.png)
 
-## Choosing a Tagging Mode
+### Choosing a Tagging Mode
 
 Once you've implementing log entry tagging within Apex or Flow, you can choose how the tags are stored within your org. Each mode has its own pros and cons - you can also build your own plugin if you want to leverage your own tagging system (note: plugins are not currently available in the managed package).
 
