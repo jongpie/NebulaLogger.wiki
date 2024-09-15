@@ -3,7 +3,7 @@
 - [Overview](./Home)
 - [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
-- [Released Package Versions](./Released-Package-Versions)
+<!-- - [Released Package Versions](./Released-Package-Versions) -->
 
 ## Configuring Logger
 
@@ -15,8 +15,10 @@
 ## Implementing Logger
 
 - [Logging in Apex](./Logger-for-Apex)
+<!--  - [Optionally Use Nebula Logger, When Available](./Dynamically-Call-Logger) -->
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
+<!-- - [Logging in OmniStudio OmniScripts and OmniStudio Integration Procedures](./Logger-for-OmniStudio) -->
 - [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
