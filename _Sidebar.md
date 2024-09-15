@@ -14,6 +14,7 @@
 
 ## Implementing Logger
 
+Manual Instrumentation
 - [Logging in Apex](./Logger-for-Apex)
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
@@ -21,6 +22,8 @@
 - [Logging via API with OpenTelemetry](./Logger-Rest-Resource)
 - [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
+
+Advanced
 - [Optionally Use Nebula Logger (When Available) in ISV Packages](./Dynamically-Call-Nebula-Logger)
 
 <!-- # LogEntryEvent\_\_e Platform Events
@@ -29,6 +32,7 @@
 
 ## Log Management
 
+Manage Telemetry Data
 - [Logger Console app](./Logger-Console-app)
 - [Assigning & Managing Logs](./Managing-Logs)
 - [Using 'View Related Log Entries' Component on Record Pages](./Related-Log-Entries-Component)
