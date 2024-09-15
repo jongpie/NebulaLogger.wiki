@@ -24,8 +24,8 @@ Manual Instrumentation
 - [Logging via API with OpenTelemetry](./Logger-Rest-Resource)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
-Advanced
-- [Optionally Use Nebula Logger (When Available) in ISV Packages](./Dynamically-Call-Nebula-Logger)
+ISVs & Package Developers
+- [Optionally Use Nebula Logger (When Available)](./Dynamically-Call-Nebula-Logger)
 
 <!-- # LogEntryEvent\_\_e Platform Events
 
