@@ -9,7 +9,7 @@
 # Configuring Nebula Logger
 
 - [Assigning Permission Sets to Users](./Assigning-Permission-Sets)
-- [Customizing Global Feature Flags](./Configure-Global-Features)
+- [Customizing Global Feature Flags](./Configuring-Global-Features)
 - [Configuring Profile & User-Specific Settings](./Configuring-User-Settings)
 - [Configuring Data Mask Rules](./Configuring-Data-Mask-Rules)
 <!-- - Trigger Handler Settings -->
