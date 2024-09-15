@@ -33,7 +33,7 @@ Troubleshooting
 ## Managing Logging Telemetry Data
 
 Pub/Sub with Platform Events
-- [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview) -->
+- [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview)
 
 Persisted Data with Custom Objects
 - [Logger Console app](./Logger-Console-app)
