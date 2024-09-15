@@ -21,7 +21,6 @@ Manual Instrumentation
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
 - [Logging in OmniStudio](./Nebula-Logger-for-OmniStudio)
 - [Logging via API with OpenTelemetry](./Logger-Rest-Resource)
-- [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
 Advanced
