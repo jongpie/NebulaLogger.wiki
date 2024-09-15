@@ -5,12 +5,14 @@
 - [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
 <!-- - [Released Package Versions](./Released-Package-Versions) -->
-nfiguring Logger
+
+#Configuring Nebula Logger
 
 - [Assigning Permission Sets to Users](./Assigning-Permission-Sets)
 - [Configuring LoggerSettings\_\_c](./Configuring-Logger-Settings)
 - [Configuring Data Mask Rules](./Configuring-Data-Mask-Rules)
 <!-- - Trigger Handler Settings -->
+- Logger parameters
 
 ## Implementing Logger
 
