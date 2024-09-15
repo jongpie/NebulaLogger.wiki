@@ -25,7 +25,7 @@ Manual Instrumentation
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 
 ISVs & Package Developers
-- [Optionally Use Nebula Logger (When Available)](./Dynamically-Call-Nebula-Logger)
+- [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
 
 <!-- # LogEntryEvent\_\_e Platform Events
 
