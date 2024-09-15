@@ -23,7 +23,7 @@ Manual Instrumentation
 - [Logging in OmniStudio](./Nebula-Logger-for-OmniStudio)
 - [Logging via API with OpenTelemetry](./Logger-REST-Resource)
 
-ISVs & Package Developers
+ISVs & Package Dependencies
 - [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
 - [Require Nebula Logger with Strongly-Coupled Package Dependency](./Adding-Package-Dependency)
 
