@@ -42,4 +42,7 @@ Manage Telemetry Data
 ## Plugin Framework
 
 - [Overview](./Plugin-Framework)
+- [Build a Plugin](./Build-a-Plugin)
+
+Official Plugins
 - [Slack Plugin](./Slack-Plugin)
