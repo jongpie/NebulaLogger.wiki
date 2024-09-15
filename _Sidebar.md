@@ -14,7 +14,7 @@
 - [Configuring Data Mask Rules](./Configuring-Data-Mask-Rules)
 <!-- - Trigger Handler Settings -->
 
-## Implementing Logger
+## Implementing Nebula Logger
 
 Manual Instrumentation
 - [Logging in Apex](./Logger-for-Apex)
@@ -31,9 +31,8 @@ Advanced
 
 - [Subscribe to `LogEntryEvent__e` Platform Events](./Log-Entry-Events-Overview) -->
 
-## Log Management
+## Managing Logging Telemetry Data
 
-Manage Telemetry Data
 - [Logger Console app](./Logger-Console-app)
 - [Assigning & Managing Logs](./Managing-Logs)
 - [Using 'View Related Log Entries' Component on Record Pages](./Related-Log-Entries-Component)
