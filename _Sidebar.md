@@ -18,7 +18,7 @@
 - [Logging in Flow & Process Builder](./Logger-for-Flow)
 - [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
 - [Logging in OmniStudio](./Nebula-Logger-for-OmniStudio)
-- [Logging via API with OpenTelemetry)(./Logger-Rest-Resource)
+- [Logging via API with OpenTelemetry](./Logger-Rest-Resource)
 - [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
 - [Optionally Use Nebula Logger (When Available) in ISV Packages](./Dynamically-Call-Nebula-Logger)
