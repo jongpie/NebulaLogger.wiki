@@ -4,6 +4,7 @@
 - [Architecture](./Architecture)
 - [Unlocked vs Managed Package](./Unlocked-vs-Managed-Package)
 <!-- - [Released Package Versions](./Released-Package-Versions) -->
+- [Core Features](./Core-Features)
 
 ## Configuring Logger
 
