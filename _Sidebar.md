@@ -15,12 +15,12 @@
 ## Implementing Logger
 
 - [Logging in Apex](./Logger-for-Apex)
-<!--  - [Optionally Use Nebula Logger, When Available](./Dynamically‐Call‐Logger) -->
-- [Logging in Flow & Process Builder](./Logger-for-Flow)
-- [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
-<!-- - [Logging in OmniStudio OmniScripts and OmniStudio Integration Procedures](./Logger-for-OmniStudio) -->
+- [Flow & Process Builder](./Logger-for-Flow)
+- [Lightning Web Components & Aura Components](./Logger-for-Components)
+- [OmniStudio](./Nebula-Logger-for-OmniStudio)
 - [Tagging Log Entries](./Tagging-Log-Entries)
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
+- [Optionally Use Nebula Logger (When Available) in ISV Packages](./Dynamically-Call-Nebula-Logger)
 
 <!-- # LogEntryEvent\_\_e Platform Events
 
