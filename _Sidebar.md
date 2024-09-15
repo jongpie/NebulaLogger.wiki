@@ -25,6 +25,7 @@ Manual Instrumentation
 
 ISVs & Package Developers
 - [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
+- [Require Nebula Logger with Strongly-Coupled Package Dependency](./Adding-Package-Dependency)
 
 Troubleshooting
 - [Troubleshooting Logging Issues](./Logging-Troubleshooting)
