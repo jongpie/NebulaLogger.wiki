@@ -17,11 +17,11 @@
 ## Implementing Nebula Logger
 
 Manual Instrumentation
-- [Logging in Apex](./Logger-for-Apex)
-- [Logging in Flow & Process Builder](./Logger-for-Flow)
-- [Logging in Lightning Web Components & Aura Components](./Logger-for-Components)
-- [Logging in OmniStudio](./Nebula-Logger-for-OmniStudio)
-- [Logging via REST API with OpenTelemetry](./Logger-REST-Resource)
+- [Logging in Apex](./Logging-in-Apex)
+- [Logging in Flow & Process Builder](./Logging-in-Flow)
+- [Logging in Lightning Web Components & Aura Components](./Logging-in-Components)
+- [Logging in OmniStudio](./Logging-in-OmniStudio)
+- [Logging via REST API with OpenTelemetry](./Logging-in-REST-API)
 
 ISVs & Package Dependencies
 - [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
