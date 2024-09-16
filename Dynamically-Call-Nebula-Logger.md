@@ -246,7 +246,7 @@ No input values are used for this action.
   </thead>
   <tbody>
     <tr>
-      <td><code>`transactionId`</code></td>
+      <td><code>transactionId</code></td>
       <td><code>String</code></td>
     </tr>
   </tbody>
