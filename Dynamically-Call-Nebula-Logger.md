@@ -7,56 +7,118 @@ This functionality is provided via the Apex class `CallableLogger`, which implem
 - Instances of the `CallableLogger` class be dynamically instantiated using something like this approach:
   
   ```apex
-  // Check for both the managed package (Nebula namespace) and the unlocked package to see if either is available
-  Type nebulaLoggerType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
-  Callable nebulaLoggerInstance = (Callable) nebulaLoggerType?.newInstance();
-  if (nebulaLoggerInstance == null) {
-    // If it's null, then neither of Nebula Logger's packages is available in the org 🥲
+  // Check if some version of Nebula Logger is available in the org
+  Type nebulaLoggerCallableType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
+  Callable nebulaLoggerCallable = (Callable) nebulaLoggerCallableType?.newInstance();
+  if (nebulaLoggerCallable == null) {
+    // If it's null, then Nebula Logger isn't available in the org 🥲, 
+    // so we'll return early & skip logging in this example.  You could also take some other approach here, 
+    // like use a fallback logging tool, or call System.debug() instead, etc.
+    
     return;
   }
   
-  // If we made it here, then some version of Nebula Logger is available (either the managed package or unlocked package)
+  // If we made it here, then some version of Nebula Logger is available 🥳
   // So, now know we can use it to log
-  nebulaLoggerInstance.call('someAction', new Map<String, Object>();
+  nebulaLoggerCallable.call('someAction', new Map<String, Object>();
   ```
 
   ### Quick Start Example
   This sample Apex class adds 2 log entries & saves them, if Nebula Logger is available in the current org. If not, it exits early / nothing happens.
 
   ```apex
-  // Check for both the managed package ("Nebula" namespace) and the unlocked package to see if either is available
-  Type nebulaLoggerType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
-  Callable nebulaLoggerInstance = (Callable) nebulaLoggerType?.newInstance();
-  if (nebulaLoggerInstance == null) {
-    // If it's null, then neither of Nebula Logger's packages is available in the org 🥲
+  // Dynamically create a instance Nebula Logger's Callable Apex class (if it's available)
+  Type nebulaLoggerCallableType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
+  Callable nebulaLoggerCallable = (Callable) nebulaLoggerCallableType?.newInstance();
+  if (nebulaLoggerCallable == null) {
     return;
   }
 
-  // Example: Add a basic "hello, world!" INFO extry
+  // Example action: Add a basic "hello, world!" INFO entry
   Map<String, Object> infoEntryInput = new Map<String, Object>{
     'loggingLevel' => System.LoggingLevel.INFO,
     'message' => 'hello, world!'
   };
-  nebulaLoggerInstance.call('newEntry', infoEntryInput);
+  nebulaLoggerCallable.call('newEntry', infoEntryInput);
 
-  // Example: Add an ERROR extry with an Apex exception
+  // Example action: Add an ERROR entry with an Apex exception
   Exception someException = new DmlException('oops');
   Map<String, Object> errorEntryInput = new Map<String, Object>{
     'exception' => someException,
     'loggingLevel' => LoggingLevel.ERROR,
     'message' => 'An unexpected exception was thrown'
   };
-  nebulaLoggerInstance.call('newEntry', errorEntryInput);
+  nebulaLoggerCallable.call('newEntry', errorEntryInput);
 
   // Example: Save any pending log entries
-  nebulaLoggerInstance.call('saveLog', null);
+  nebulaLoggerCallable.call('saveLog', null);
   ```
 
 ## Available Actions
 
-There are currently 8 actions supported by `CallablerLogger` - each action (discussed below) essentially corresponds to a similar method in the core `Logger` Apex class. These actions can also be used [when logging in OmniStudio](./Logging-in-OmniStudio).
+There are currently 8 actions supported by `CallablerLogger` - each action (discussed below) essentially corresponds to a similar method in the core `Logger` Apex class. 
 
-### Returned Output for All Actions
+### OmniStudio Support
+
+The actions in `CallableLogger` can also be used [when logging in OmniStudio](./Logging-in-OmniStudio). As of Salesforce's Summer '21, OmniScripts and Integration Procedures support using `Callable` Apex classes via remote actions. In [Salesforce's docs](https://help.salesforce.com/s/articleView?id=ind.v_dev_t_callable_implementations_651821.htm&type=5), it states:
+
+> Vlocity Apex classes and the Remote Actions of OmniScripts and Integration Procedures support the Callable interface beginning in the Summer '21 release.
+>
+> Although the VlocityOpenInterface and VlocityOpenInterface2 interfaces enable flexible implementations with a uniform signature, they reside in the Vlocity managed package and aren't truly Salesforce standards. However, classes that implement VlocityOpenInterface or VlocityOpenInterface2 also implement the Callable Interface, which is a Salesforce standard.
+>
+> In addition, Remote Actions of OmniScripts and Integration Procedures can invoke any class that implements Callable, regardless of whether it implements VlocityOpenInterface or VlocityOpenInterface2. You specify the Remote Class, Remote Method, and Additional Input properties in the same way for classes that implement any of these interfaces.
+
+This makes the `CallableLogger` both the solution for dynamically logging in Apex, as well the solution to OmniStudio logging. Internally, the `CallableLogger` class does some additional handling of OmniStudio's format for passing the `args` parameter in `call()` - but ultimately, the same actions & same inputs are available in both Apex & OmniStudio.
+
+### Input Handling for All Actions
+The `Callable` interface's one method (shown below) expects an `args` map as the second parameter. This gives a way for developers to dynamically pass any needed parameters/data to the action being called.
+ - `Object call(String action, Map<String,Object> args)`
+
+But not all actions in `CallableLogger` require any input - and in those cases, you can simply pass `null` for the `args` parameter.
+
+Example: `newEntry` requires input, passed via the `args` map parameter
+```apex
+// Dynamically create a instance Nebula Logger's Callable Apex class (if it's available)
+Type nebulaLoggerCallableType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
+Callable nebulaLoggerCallable = (Callable) nebulaLoggerCallableType?.newInstance();
+if (nebulaLoggerCallable == null) {
+  return;
+}
+
+// Example: Add a basic "hello, world!" INFO entry
+Map<String, Object> infoEntryInput = new Map<String, Object>{
+  'loggingLevel' => System.LoggingLevel.INFO,
+  'message' => 'hello, world!'
+};
+nebulaLoggerCallable.call('newEntry', infoEntryInput);
+```
+
+Example: `saveLog` has some optional inputs, but no input is required. In this case, you can pass `null` for `args`, instead of needing to pass an empty (and pointless) instance of `Map<String, Object>`
+
+```apex
+// Dynamically create a instance Nebula Logger's Callable Apex class (if it's available)
+Type nebulaLoggerCallableType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
+Callable nebulaLoggerInstance = (Callable) nebulaLoggerCallableType?.newInstance();
+if (nebulaLoggerInstance == null) {
+  return;
+}
+
+// Example: ✅ Save logs, using default settings (no input required)
+nebulaLoggerInstance.call('saveLog', null);
+
+// Example: ❌ When saving logs, passing an empty map to the call() method (shown below)
+// is fine & everything will work, but it's not necessary for actions that have no required inputs
+nebulaLoggerInstance.call('saveLog', new Map<String, Object>());
+
+// Example: ℹ️ Save logs, using some optional settings
+Map<String, Object> saveLogInput = new Map<String, Object>{
+  'saveMethodName' => 'SYNCHRONOUS_DML'
+};
+```
+
+Details about the specific inputs used for each action are documented below in [the available actions section](#available-actions)
+
+### Output Handling for All Actions
 All actions return an instance of `Map<String, Object>` as the output. The `call()` method always returns an `Object`, so the returned value will have to be cast to `Map<String, Object>` if you wish to inspect the returned information.
 
 - ✅When the `call()` method finishes successfully, the map contains the key `isSuccess`, with a value of `true`
@@ -70,13 +132,13 @@ All actions return an instance of `Map<String, Object>` as the output. The `call
 
 ```apex
 // An example of checking the result of the action call
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
-if (nebulaLoggerInstance == null) {
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
+if (nebulaLoggerCallable == null) {
   return;
 }
 
 
-Map<String, Object> output = (Map<String, Object>) nebulaLoggerInstance.call('saveLog', null);
+Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable.call('saveLog', null);
 System.debug('Log entries were successfully saved in Nebula Logger: ' + output.get('isSuccess'));
 System.debug('Save exception type: ' + output.get('exceptionMessage'));
 System.debug('Save exception message: ' + output.get('exceptionType'));
@@ -182,8 +244,8 @@ Map<String, Object> newEntryInput = new Map<String, Object>{
   'message' => 'An unexpected exception was thrown'
   'record' => someAccount
 };
-Callable nebulaLoggerInstance = (Callable) System.Type.forName('CallableLogger')?.newInstance();
-nebulaLoggerInstance?.call('newEntry', newEntryInput);
+Callable nebulaLoggerCallable = (Callable) System.Type.forName('CallableLogger')?.newInstance();
+nebulaLoggerCallable?.call('newEntry', newEntryInput);
 ```
 
 ## `saveLog` Action
@@ -218,13 +280,13 @@ No additional output values are returned for this action.
 ### Example Usage
 
 ```apex
-System.Callable nebulaLoggerInstance = (System.Callable) System.Type.forName('CallableLogger')?.newInstance();
+System.Callable nebulaLoggerCallable = (System.Callable) System.Type.forName('CallableLogger')?.newInstance();
 
 // Save using the default save method
-nebulaLoggerInstance?.call('saveLog', null);
+nebulaLoggerCallable?.call('saveLog', null);
 
 // Save using a specific save method
-nebulaLoggerInstance?.call('saveLog', new Map<String, Object>{ 'saveMethodName' => 'SYNCHRONOUS_DML' });
+nebulaLoggerCallable?.call('saveLog', new Map<String, Object>{ 'saveMethodName' => 'SYNCHRONOUS_DML' });
 ```
 
 ## `getTransactionId` Action
@@ -255,9 +317,9 @@ No input values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
-Map<String, Object> output = (Map<String, Object>) nebulaLoggerInstance?.call('getTransactionId', null);
+Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable?.call('getTransactionId', null);
 System.debug('Current transaction ID: ' + (String) output.get('transactionId'));
 ```
 
@@ -289,9 +351,9 @@ No input values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
-Map<String, Object> output = (Map<String, Object>) nebulaLoggerInstance?.call('getParentLogTransactionId', null);
+Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable?.call('getParentLogTransactionId', null);
 System.debug('Current parent log transaction ID: ' + (String) output.get('parentLogTransactionId'));
 ```
 
@@ -326,9 +388,9 @@ No output values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
-Map<String, Object> output = (Map<String, Object>) nebulaLoggerInstance?.call('getParentLogTransactionId', null);
+Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable?.call('getParentLogTransactionId', null);
 System.debug('Current parent log transaction ID: ' + (String) output.get('parentLogTransactionId'));
 ```
 
@@ -360,9 +422,9 @@ No input values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
-Map<String, Object> output = (Map<String, Object>) nebulaLoggerInstance?.call('getScenario', null);
+Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable?.call('getScenario', null);
 System.debug('Current scenario: ' + (String) output.get('scenario'));
 ```
 
@@ -397,10 +459,10 @@ No additional output values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
 Map<String, Object> input = new Map<String, Object>{ 'scenario' => 'some scenario' };
-nebulaLoggerInstance?.call('setScenario', input);
+nebulaLoggerCallable?.call('setScenario', input);
 ```
 
 ## `endScenario` Action
@@ -434,8 +496,8 @@ No additional output values are used for this action.
 ### Example Usage
 
 ```apex
-Callable nebulaLoggerInstance = (Callable) Type.forName('CallableLogger')?.newInstance();
+Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
 
 Map<String, Object> input = new Map<String, Object>{ 'scenario' => 'some scenario' };
-nebulaLoggerInstance?.call('endScenario', input);
+nebulaLoggerCallable?.call('endScenario', input);
 ```
