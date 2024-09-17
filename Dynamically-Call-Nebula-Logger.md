@@ -3,7 +3,7 @@ As of `v4.14.10`, Nebula Logger includes the ability for ISVs & package develope
 
 This functionality is provided via the Apex class `CallableLogger`, which implements [Apex's `Callable` interface](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_interface_System_Callable.htm). 
 - The `Callable` interface only has 1 method: `Object call(String action, Map<String,Object> args)`. It leverages string keys and generic `Object` values as a mechanism to provide loose coupling on Apex classes that may or may not exist in a Salesforce org.
-- The `CallableLogger` class provides dynamic access to a subset of Nebula Logger's core features.
+- The `CallableLogger` class provides dynamic access to Nebula Logger's core features.
 - Instances of the `CallableLogger` class be dynamically instantiated using something like this approach:
   
   ```apex
