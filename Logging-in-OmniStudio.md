@@ -16,7 +16,7 @@ Within the remote action, there are 2 or 3 items to provide for the action:
 2. **Remote Method**: The name of the action in `CallableLogger`
 3. **Extra Payload**: Any additional inputs required for the specified action. Not all actions in Nebula Logger require additional inputs.
 
-![image](https://github.com/user-attachments/assets/99f2ed93-93ec-409f-9db6-4e8b483bc721)
+![image](https://github.com/user-attachments/assets/ca6b88fb-a10f-4718-a70b-25471c9497f1)
 
 ### Logging in Integration Procedures
 Similar to OmniScripts, first, find & add a remote action to your Integration Procedure
