@@ -6,8 +6,6 @@ For OmniStudio builders, the included Apex class `CallableLogger` can be used in
 
 In both cases, the `CallableLogger` class can be configured as a remote action - depending on which action is being called, some additional inputs may need to be provided. For more details (including what actions are available, and their required inputs), see [the list of available actions](./Dynamically-Call-Nebula-Logger#available-actions) in the `CallableLogger` Apex class.
 
-`TODO` Add omnistudio screenshots for script & IP
-
 ### Logging in OmniScripts
 First, find & add a remote action element to your OmniScript
 
