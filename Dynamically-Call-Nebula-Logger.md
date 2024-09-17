@@ -54,7 +54,7 @@ This functionality is provided via the Apex class `CallableLogger`, which implem
 
 ## Available Actions
 
-There are currently 8 actions supported by `CallablerLogger` - each action (discussed below) essentially corresponds to a similar method in the core `Logger` Apex class. These actions can also be used [when logging in OmniStudio](../Logging-in-OmniStudio).
+There are currently 8 actions supported by `CallablerLogger` - each action (discussed below) essentially corresponds to a similar method in the core `Logger` Apex class. These actions can also be used [when logging in OmniStudio](./Logging-in-OmniStudio).
 
 ### Returned Output for All Actions
 All actions return an instance of `Map<String, Object>` as the output. The `call()` method always returns an `Object`, so the returned value will have to be cast to `Map<String, Object>` if you wish to inspect the returned information.
