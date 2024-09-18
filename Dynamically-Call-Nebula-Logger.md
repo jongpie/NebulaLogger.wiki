@@ -133,13 +133,13 @@ All actions return an instance of `Map<String, Object>` as the output. The `call
 ### Example Syntax for All Actions
 
 ```apex
-// An example of checking the result of the action call
-Callable nebulaLoggerCallable = (Callable) Type.forName('CallableLogger')?.newInstance();
-if (nebulaLoggerCallable == null) {
+Type nebulaLoggerCallableType = Type.forName('Nebula', 'CallableLogger') ?? Type.forName('CallableLogger');
+Callable nebulaLoggerInstance = (Callable) nebulaLoggerCallableType?.newInstance();
+if (nebulaLoggerInstance == null) {
   return;
 }
 
-
+// An example of checking the result of the action call
 Map<String, Object> output = (Map<String, Object>) nebulaLoggerCallable.call('saveLog', null);
 System.debug('Log entries were successfully saved in Nebula Logger: ' + output.get('isSuccess'));
 System.debug('Save exception type: ' + output.get('exceptionMessage'));
