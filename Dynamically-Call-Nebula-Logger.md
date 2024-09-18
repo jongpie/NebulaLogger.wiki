@@ -12,8 +12,9 @@ This functionality is provided via the Apex class `CallableLogger`, which implem
   Callable nebulaLoggerCallable = (Callable) nebulaLoggerCallableType?.newInstance();
   if (nebulaLoggerCallable == null) {
     // If it's null, then Nebula Logger isn't available in the org 🥲, 
-    // so we'll return early & skip logging in this example.  You could also take some other approach here, 
-    // like use a fallback logging tool, or call System.debug() instead, etc.
+    // so we'll return early & skip logging in this example. You could also take 
+    // some other approach here, like use a fallback logging tool, 
+    // or call System.debug() instead, etc.
     
     return;
   }
