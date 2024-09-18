@@ -20,7 +20,7 @@ This functionality is provided via the Apex class `CallableLogger`, which implem
   }
   
   // If we made it here, then some version of Nebula Logger is available 🥳
-  // So, now know we can use it to log
+  // So, now we know we can use it to log
   nebulaLoggerCallable.call('someAction', new Map<String, Object>();
   ```
 
