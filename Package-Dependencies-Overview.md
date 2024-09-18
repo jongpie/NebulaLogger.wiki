@@ -1,6 +1,6 @@
 For ISVs & consultants building Salesforce packages (1GP or 2GP), Nebula Logger can be integrated into your package to provide logging capabilities. But there is not one approach that works for everyone in all situations, so there are 4 ways currently supported for leveraging Nebula Logger in your own package:
 
-## No Dependency, By Bundling Nebula Logger's Metadata
+## 1. No Dependency, By Bundling Nebula Logger's Metadata
 
 All of Nebula Logger's metadata is open source & available in GitHub. You can include all of its metadata in your own package, and have full control
 
@@ -8,14 +8,14 @@ All of Nebula Logger's metadata is open source & available in GitHub. You can in
 - ❌ This puts more work on ISVs/consultants - a copy of Nebula Logger needs to be added/maintained within their package
 - ❌ If a customer _does_ have Nebula Logger installed, then logging data is fragmented in the org: customer logs are stored in their installed version of Nebula Logger, and the ISV package's logs are stored in its own copy of Nebula Logger's objects.
 
-## Required Package Dependency, By Requiring Nebula Logger's Package to be Installed
+## 2. Required Package Dependency, By Requiring Nebula Logger's Package to be Installed
 
 Add a required dependency to your package for one of Nebula Logger's packages (typically the managed package, since it has a namespace)
 
 - ✅ Great for customers that already use Nebula Logger in their org
 - ❌ Customers that don't have Nebula Logger installed cannot install the ISV package
 
-## Optional Package Dependency, Using Extension Packages + Configuration
+## 3. Optional Package Dependency, Using Extension Packages + Configuration
 
 Add an optional dependency to your package, using extension packages + adding some additional metadata + dynamic Apex code in your own package.
 
@@ -28,7 +28,7 @@ Add an optional dependency to your package, using extension packages + adding so
   - When customers have both Apex Rollup & Nebula Logger installed, they can install Apex Rollup's optional [Nebula Logger plugin package](https://github.com/jamessimone/apex-rollup/tree/v1.5.30/plugins/NebulaLogger)
     - This package has dependencies [on both Apex Rollup's unlocked package & Nebula Logger's unlocked package](https://github.com/jamessimone/apex-rollup/blob/v1.5.30/sfdx-project.json#L34-L41), and the same concept should work if you'd rather depend on the managed package version of Nebula Logger (instead of the unlocked)
 
-## Optional Package Dependency, Using Apex's `Callable` interface
+## 4. Optional Package Dependency, Using Apex's `Callable` interface
 
 Add a loosely-coupled optional dependency, by using Nebula Logger via Apex's `Callable` interface
 
