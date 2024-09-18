@@ -114,6 +114,7 @@ nebulaLoggerInstance.call('saveLog', new Map<String, Object>());
 Map<String, Object> saveLogInput = new Map<String, Object>{
   'saveMethodName' => 'SYNCHRONOUS_DML'
 };
+nebulaLoggerInstance.call('saveLog', saveLogInput);
 ```
 
 Details about the specific inputs used for each action are documented below in [the available actions section](#available-actions)
