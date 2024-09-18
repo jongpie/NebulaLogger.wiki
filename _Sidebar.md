@@ -24,7 +24,7 @@ Manual Instrumentation
 - [Logging in OpenTelemetry (OTEL) REST API](./Logging-in-OpenTelemetry-REST-API)
 
 ISVs & Package Dependencies
-- [Overview of Options](./Package-Dependencies-Overview)
+- [Overview](./Package-Dependencies-Overview)
 - [Optionally Use Nebula Logger (When Available) with `Callable` Interface](./Dynamically-Call-Nebula-Logger)
 - [Require Nebula Logger with Strongly-Coupled Package Dependency](./Adding-Package-Dependency)
 
