@@ -5,6 +5,7 @@ If you want to add your own automation to the included custom objects, you can l
 - `LogEntry__c` custom object
 - `LogEntryTag__c` custom object
 - `LoggerTag__c` custom object
+- `LoggerScenario__c` custom object
 
 This framework (currently in beta) makes it easy to build your own plugins, or deploy/install others' prebuilt packages, without having to modify the logging system directly.
 
