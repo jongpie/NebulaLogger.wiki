@@ -130,6 +130,12 @@ All actions return an instance of `Map<String, Object>` as the output. The `call
   2. `exceptionStackTrace` - the value of `thrownException.getStackTraceString()`
   3. `exceptionType` - the value of `thrownException.getTypeName()`
 
+As of [release `v4.14.16`](https://github.com/jongpie/NebulaLogger/releases/tag/v4.14.16), Nebula Logger automatically includes details about the current transaction in the output of all actions:
+
+- `transactionId`: The current transaction ID, returned from `Logger.getTransactionId()`
+- `parentLogTransactionId`: The parent log transaction ID (or `null` if no parent has been set), returned from `Logger.getParentLogTransactionId()`
+- `requestId`:  The Salesforce-generated request ID, returned from `System.Request.getCurrent().getRequestId()`
+
 ### Example Syntax for All Actions
 
 ```apex
@@ -189,6 +195,12 @@ This action is used to add new log entries in Nebula Logger. It is the equivalen
       <td>Optional</td>
       <td><code>System.Exception</code></td>
       <td>When provided, Nebula Logger automatically stores details about the provided exception the log entry to the specified SObject record ID.<br /><br />Cannot be used at the same time as <code>record</code>, <code>recordList</code>, or </code>recordMap</code></td>
+    </tr>
+    <tr>
+      <td><code>parentLogTransactionId</code></td>
+      <td>Optional</td>
+      <td><code>String</code></td>
+      <td>When provided, Nebula Logger automatically uses the value to call <code>Logger.setParentLogTransactionId(theValue);</code> before creating the new entry.</td>
     </tr>
     <tr>
       <td><code>recordId</code></td>
