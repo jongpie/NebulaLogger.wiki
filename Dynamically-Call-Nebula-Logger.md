@@ -248,15 +248,15 @@ No additional output values are returned for this action.
 ##### Example Usage
 
 ```apex
-Account someAccount = [SELECT Id, Name ]
+User currentUser = [SELECT Id, Name FROM User WHERE Id = :UserInfo.getUserId()];
 Exception someException = new DmlException('oops');
 
 // Add a new entry with an account & an exception as supporting context/data
 Map<String, Object> newEntryInput = new Map<String, Object>{
   'exception' => someException,
   'loggingLevel' => LoggingLevel.ERROR,
-  'message' => 'An unexpected exception was thrown'
-  'record' => someAccount
+  'message' => 'An unexpected exception was thrown',
+  'record' => currentUser 
 };
 Callable nebulaLoggerCallable = (Callable) System.Type.forName('CallableLogger')?.newInstance();
 nebulaLoggerCallable?.call('newEntry', newEntryInput);
