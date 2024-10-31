@@ -162,7 +162,7 @@ This action is used to add new log entries in Nebula Logger. It is the equivalen
 - `info()` overloads, like `Logger.info('hello, world');`
 - `debug()` overloads, like `Logger.debug('hello, world');`
 - `fine()` overloads, like `Logger.fine('hello, world');`
-- `finer()` overloads, like `Logger.fine('rhello, world');`
+- `finer()` overloads, like `Logger.fine('hello, world');`
 - `finest()` overloads, like `Logger.finest('hello, world');`
 - `newEntry()` overloads, like `Logger.newEntry(LoggingLevel.INFO, 'hello, world');`
 
