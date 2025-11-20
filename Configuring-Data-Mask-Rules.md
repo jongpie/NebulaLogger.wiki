@@ -2,6 +2,10 @@ Nebula Logger provides the ability to automatically mask sensitive data (such as
 
 - `LogEntryEvent__e.Message__c` (platform event)
 - `LogEntryEvent__e.RecordJson__c` (platform event)
+- `LogEntryEvent__e.HttpRequestBody__c` (platform event)
+- `LogEntryEvent__e.HttpResponseBody__c` (platform event)
+- `LogEntryEvent__e.RestRequestBody__c` (platform event)
+- `LogEntryEvent__e.RestResponseBody__c` (platform event)
 - `LogEntry__c.Message__c` (custom object)
 - `LogEntry__c.RecordJson__c` (custom object)
 
