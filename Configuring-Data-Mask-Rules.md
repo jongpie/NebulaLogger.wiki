@@ -1,13 +1,13 @@
-Nebula Logger provides the ability to automatically mask sensitive data (such as credit card numbers, social security numbers, etc.) within the "Message" and "Record JSON" fields. Specifically, it covers masking data in:
+Nebula Logger provides the ability to automatically mask sensitive data (such as credit card numbers, social security numbers, etc.) within the fields that may contain some sensitive data (e.g. "Message", "Record JSON", etc.). Specifically, it covers masking data in:
 
-- `LogEntryEvent__e.Message__c` (platform event)
-- `LogEntryEvent__e.RecordJson__c` (platform event)
-- `LogEntryEvent__e.HttpRequestBody__c` (platform event)
-- `LogEntryEvent__e.HttpResponseBody__c` (platform event)
-- `LogEntryEvent__e.RestRequestBody__c` (platform event)
-- `LogEntryEvent__e.RestResponseBody__c` (platform event)
-- `LogEntry__c.Message__c` (custom object)
-- `LogEntry__c.RecordJson__c` (custom object)
+- `LogEntryEvent__e.Message__c`
+- `LogEntryEvent__e.RecordJson__c`
+- `LogEntryEvent__e.HttpRequestBody__c`
+- `LogEntryEvent__e.HttpResponseBody__c`
+- `LogEntryEvent__e.RestRequestBody__c`
+- `LogEntryEvent__e.RestResponseBody__c`
+
+After processing of LogEntryEvent__e and it's conversion to LogEntry__c object, corresponding fields on LogEntry__c are masked as well.
 
 ## `LogEntryDataMaskRule__mdt` Custom Metadata Type (CMDT)
 
